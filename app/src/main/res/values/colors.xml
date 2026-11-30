@@ -2,10 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="verdeosc">##2D421D</color>
-    <color name="beige">##FFE1C1</color>
-    <color name="marronclaro">##BA995A</color>
-    <color name="verdeclar">##AACCB0</color>
-    <color name="marron">##6C5543</color>
+    <color name="verdeosc">#2D421D</color>
+    <color name="beige">#FFE1C1</color>
+    <color name="marronclaro">#BA995A</color>
+    <color name="verdeclar">#AACCB0</color>
+    <color name="marron">#6C5543</color>
 
 </resources>
